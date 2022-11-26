@@ -15,6 +15,21 @@ Esse conjunto de fatores impulsionou a escolha do tema. A principal necessidade 
 
 # Sobre o Dataset
 
+O dataset **_"Summer Olympics Medals (1976-2008)"_** foi extraído do [Kaggle](https://www.kaggle.com/datasets/divyansh22/summer-olympics-medals) e possui somente um dataframe, que tem o nome **_Summer-Olympic-medals-1976-to-2008.csv_**.
+
+O dataframe possui as seguintes colunas/atributos:
+- **City** - Cidade onde foram realizados os jogos olímpicos.
+- **Year** - Ano onde foram realizados os jogos olímpicos.
+- **Sport** - Categoria esportiva (por exemplo, esportes aquáticos, atletismo, etc.).
+- **Discipline** - Disciplina dentro do esporte (por exemplo, mergulho, natação, etc.).
+- **Event** - Nome do evento dentro da disciplina específica (por exemplo, 100m borboleta, basquete, etc.).
+- **Athlete** - Atleta.
+- **Gender** - Gênero.
+- **Country_Code** - Código de 3 caracteres do país.
+- **Country** - País que o atleta vencedor pertence.
+- **Event_gender** - Gêneros que participaram do evento (Masculino, Feminino ou Evento Comum).
+- **Medal** - Medalha.
+
 # Escopo
 
 ## Entendendo o Algoritmo

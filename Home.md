@@ -30,6 +30,16 @@ O dataframe possui as seguintes colunas/atributos:
 - **Event_gender** - Gêneros que participaram do evento (Masculino, Feminino ou Evento Comum).
 - **Medal** - Medalha.
 
+Exemplo:
+
+| City | Year | Sport | Discipline | Event | Athlete | Gender | Country_Code | Country | Event_gender | Medal |
+| --- | ----------- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Montreal | 1976 | Athletics | Athletics | 1500m | KAZANKINA, Tatiana | Women | URS | Soviet Union | W | Gold |
+| Barcelona| 1992 | Basketball | Basketball | basketball | EWING, Patrick Aloysius | Men | USA | United States | M | Gold |
+| Atlanta | 1996| Equestrian| Jumping| team| MIRANDA NETO, Alvaro | Men| BRA| Brazil  | X | Bronze|
+| Sydney| 2000| Athletics| Athletics| long jump| DRECHSLER, Heike | Women| GER| Germany| W | Gold|
+| Beijing | 2008| Volleyball | Volleyball | volleyball | STEINBRECHER, Marianne | Women | BRA | Brazil | W | Gold |
+
 # Escopo
 
 ## Entendendo o Algoritmo

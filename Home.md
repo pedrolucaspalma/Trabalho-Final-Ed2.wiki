@@ -5,7 +5,7 @@ Este é o projeto do grupo 1 da disciplina de Estruturas de Dados 2, nosso prop�
 
 # Objetivo 
 
-Nosso objetivo é analisar uma base de dados sobre as olimpíadas, e estudar a hipótese de que países que sediam o evento tem maior chance de ganhar a maior quantidade de medalhas
+Nosso objetivo é analisar uma base de dados sobre as olimpíadas, e estudar a hipótese de que se países que sediam o evento tem mais chance de ganhar a maior quantidade de medalhas
 
 # Necessidade 
 

@@ -5,7 +5,7 @@ Este é o projeto do grupo 1 da disciplina de Estruturas de Dados 2, nosso prop�
 
 # Objetivo 
 
-Nosso objetivo é analisar uma base de dados sobre as olimpíadas, e estudar a hipótese de que 
+Nosso objetivo é analisar uma base de dados sobre as olimpíadas, e estudar a hipótese de que países que sediam o evento tem maior chance de ganhar a maior quantidade de medalhas
 
 # Necessidade 
 
@@ -41,5 +41,9 @@ Exemplo:
 | Beijing | 2008| Volleyball | Volleyball | volleyball | STEINBRECHER, Marianne | Women | BRA | Brazil | W | Gold |
 
 # Escopo
+
+O grafo que será gerado a partir da base de dados estará disposto desta forma:
+
+![](https://user-images.githubusercontent.com/72577690/204155021-0409ccbd-091d-4f3c-b983-c6ec41429a4a.png)
 
 ## Entendendo o Algoritmo

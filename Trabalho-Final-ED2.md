@@ -48,3 +48,5 @@ O grafo que será gerado a partir da base de dados estará disposto desta forma:
 
 ![](https://user-images.githubusercontent.com/72577690/204155021-0409ccbd-091d-4f3c-b983-c6ec41429a4a.png)
 
+# Classes
+

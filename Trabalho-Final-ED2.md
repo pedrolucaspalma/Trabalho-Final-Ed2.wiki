@@ -52,7 +52,7 @@ O grafo que será gerado a partir da base de dados estará disposto desta forma:
 
 # Algoritmos
 Os algoritmos utilizados foram:
-- Busca por altura
+- Busca por largura
 - Busca por profundidade
 
 # Resultado

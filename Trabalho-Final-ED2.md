@@ -50,3 +50,4 @@ O grafo que será gerado a partir da base de dados estará disposto desta forma:
 
 # Classes
 
+# Resultado

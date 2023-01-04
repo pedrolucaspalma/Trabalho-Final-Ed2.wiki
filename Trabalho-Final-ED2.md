@@ -53,4 +53,5 @@ O grafo que será gerado a partir da base de dados estará disposto desta forma:
 # Algoritmos
 
 # Resultado
+Visualização do grafo:
 ![003083d7-02da-415d-9a80-836efb7eeb0d](https://user-images.githubusercontent.com/88741244/210661392-56075169-d133-4c4a-b58a-e0f90db4d575.png)

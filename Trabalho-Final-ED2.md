@@ -50,6 +50,18 @@ O grafo que será gerado a partir da base de dados estará disposto desta forma:
 
 # Classes
 
+- Classe Country 
+
+Nesta classe, o método construtor cria os atributos de nome e resultado para o objeto Country.
+
+O segundo método na classe garante que os atributos sejam anexados como strings no método.
+
+Por fim, adiciona ambos os atributos em uma lista.
+
+- Classe Discipline
+- Classe Olympics
+- Classe Result
+
 # Algoritmos
 Os algoritmos utilizados foram:
 ## Busca em largura

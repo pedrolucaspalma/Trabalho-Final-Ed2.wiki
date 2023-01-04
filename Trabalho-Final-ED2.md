@@ -51,6 +51,9 @@ O grafo que será gerado a partir da base de dados estará disposto desta forma:
 # Classes
 
 # Algoritmos
+Os algoritmos utilizados foram:
+- Busca por altura
+- Busca por profundidade
 
 # Resultado
 Visualização do grafo:

@@ -66,6 +66,7 @@ Nesta classe, o método construtor cria os atributos de nome e resultado para o 
 Classe base para armazenar os dados do grafo em memória. A implementação do grafo foi feita através de uma matriz de adjacências, em que a classe Olympics possui duas listas que armazenam os nós (que são instâncias de objetos das classes Country e Discipline). Dessa forma, cada nó (Country ou Discipline) possui uma lista de Results, que representa quantas medalhas cada país recebeu naquela modalidade (no grafo, são arestas com pesos). Possui métodos para buscar, adicionar e remover nós, além de uma visualização gráfica com as bibliotecas networkx e pyplot. 
 
 - Classe Result
+
 Classe feita para "printar" os resultados de uma equipe. Seu construtor recebe o nome do país, a modalidade e a quantidade de medalhas adquirida nessa modalidade. 
 
 # Algoritmos

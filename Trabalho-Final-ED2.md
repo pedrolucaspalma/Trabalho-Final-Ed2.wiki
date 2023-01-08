@@ -65,7 +65,7 @@ Nesta classe, o método construtor cria os atributos de nome e resultado para o 
 - Classe Result
 
 # Algoritmos
-Os algoritmos utilizados foram:
+Os algoritmos utilizados foram o de "busca em largura" e "busca em profundidade"
 
 ## Busca em largura
 Formalmente, um algoritmo de busca em profundidade realiza uma [busca não-informada](https://pt.wikipedia.org/w/index.php?title=Busca_n%C3%A3o-informada&action=edit&redlink=1) que progride através da expansão do primeiro nó filho da árvore de busca, e se aprofunda cada vez mais, até que o alvo da busca seja encontrado ou até que ele se depare com um nó que não possui filhos (nó folha). Então a busca retrocede (backtrack) e começa no próximo nó.

@@ -48,15 +48,17 @@ O grafo que será gerado a partir da base de dados estará disposto desta forma:
 
 ![](https://user-images.githubusercontent.com/72577690/204155021-0409ccbd-091d-4f3c-b983-c6ec41429a4a.png)
 
+# Tratamento e Análise de Dados
+
+Inicialmente, os CSVs do dataset passaram por um tratamento de dados utilizando Pandas. Foi criado um caminho para o arquivo do CSV e uma lista de strings contendo as colunas que seriam usadas (Dentre as quais, foram:'Year','Discipline', 'Country', 'Medal'). Os dados dessas colunas foram filtrados de forma que apenas contivessem linhas da Tabela das Olímpiadas de Beijing (2008). Essas mesmas linhas foram agrupadas de forma que pudéssemos obter uma contagem de medalhas para cada país por cada modalidade de esporte. 
+
+Utilizando as arestas que foram criadas nas classes, preenchendo o grafo com vértices e usando os algoritmos de busca implementados foi criada a visualização do grafo.
+
 # Classes
 
 - Classe Country 
 
-Nesta classe, o método construtor cria os atributos de nome e resultado para o objeto Country.
-
-O segundo método na classe garante que os atributos sejam anexados como strings no método.
-
-Por fim, adiciona ambos os atributos em uma lista.
+Nesta classe, o método construtor cria os atributos de nome e resultado para o objeto Country. O segundo método na classe garante que os atributos sejam anexados como strings no método. Por fim, adiciona ambos os atributos em uma lista.
 
 - Classe Discipline
 - Classe Olympics

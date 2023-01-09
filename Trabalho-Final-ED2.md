@@ -58,9 +58,12 @@ Utilizando as arestas que foram criadas nas classes, preenchendo o grafo com vé
 
 - Classe Country 
 
-Nesta classe, o método construtor cria os atributos de nome e resultado para o objeto Country. O segundo método na classe garante que os atributos sejam anexados como strings no método. Por fim, adiciona ambos os atributos em uma lista.
+Nesta classe, o método construtor cria os atributos de nome e resultado para o objeto Country. O segundo método na classe garante que os atributos sejam anexados como strings no método. Esta classe tem um atributo que guarda listas, denominado "Results", no último método é inserido um novo elemento no final dessa lista, servindo como matriz adjacente.
 
 - Classe Discipline
+
+Tem a lógica parecida com a última classe, onde o método construtor cria os atributos de nome e resultado para o objeto Discipline, desta vez. O terceiro método na classe garante que os atributos sejam anexados como strings no método. Esta classe tem um atributo que guarda listas, denominado "Results", no último método é inserido um novo elemento no final dessa lista, servindo como matriz adjacente.
+
 - Classe Olympics
 
 Classe base para armazenar os dados do grafo em memória. A implementação do grafo foi feita através de uma matriz de adjacências, em que a classe Olympics possui duas listas que armazenam os nós (que são instâncias de objetos das classes Country e Discipline). Dessa forma, cada nó (Country ou Discipline) possui uma lista de Results, que representa quantas medalhas cada país recebeu naquela modalidade (no grafo, são arestas com pesos). Possui métodos para buscar, adicionar e remover nós, além de uma visualização gráfica com as bibliotecas networkx e pyplot. 

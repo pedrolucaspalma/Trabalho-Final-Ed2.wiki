@@ -58,7 +58,7 @@ Utilizando as arestas que foram criadas nas classes, preenchendo o grafo com vé
 
 - Classe Country 
 
-Nesta classe, o método construtor cria os atributos de nome e resultado para o objeto Country. O segundo método na classe garante que os atributos sejam anexados como strings no método. Esta classe tem um atributo que guarda listas, denominado "Results", no último método é inserido um novo elemento no final dessa lista, servindo como matriz adjacente.
+Nesta classe, o método `___init___` (construtor da classe) instancia o objeto com os atributos de nome e resultado de um objeto Country. O método `___str___` na classe é um utilitário que retorna uma string que representa o objeto para ser impressa. O atributo results é uma lista que guarda objetos de "Results". Cada objeto Result representa uma aresta com peso, guardando dois nós conexos do grafo (Country e Discipline) e o número de medalhas conquistadas pelo país na modalidade.
 
 - Classe Discipline
 
